@@ -40,6 +40,14 @@
               Kontak
             </router-link>
           </li>
+          <li>
+            <router-link 
+              to="/aboutme" 
+              class="text-white font-normal transition-colors hover:text-blue-300 focus:text-blue-300"
+            >
+              Tentang Saya
+            </router-link>
+          </li>
         </ul>
       </div>
       <hr class="my-8 border-blue-300" />
