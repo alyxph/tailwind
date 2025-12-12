@@ -62,6 +62,16 @@
         >
           Kontak
         </router-link>
+        <router-link 
+          to="/aboutme" 
+          class="border-b-2 transition-colors duration-200 mx-1.5 sm:mx-6"
+          :class="$route.path === '/aboutme' 
+            ? 'text-white border-white font-semibold' 
+            : 'border-transparent hover:text-white hover:border-white'"
+
+        >
+          Tentang Saya
+        </router-link>
       </div>
     </div>
 
@@ -114,6 +124,17 @@
               : 'hover:bg-blue-700'"
           >
             <i class="fas fa-envelope mr-3"></i>Kontak
+          </router-link>
+
+          <router-link 
+            to="/aboutme" 
+            @click="closeMenu"
+            class="px-4 py-3 rounded-lg text-white transition-colors duration-200"
+            :class="$route.path === '/aboutme' 
+              ? 'bg-blue-700 font-semibold' 
+              : 'hover:bg-blue-700'"
+          >
+            <i class="fas fa-user mr-3"></i>Tentang Saya
           </router-link>
         </div>
       </div>

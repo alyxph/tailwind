@@ -4,6 +4,7 @@ import Contact from '../views/Contact.vue'
 import Jelajahi from '../views/jelajahi.vue'
 import DetailDynamic from '../components/DetailDynamic.vue'
 import Tentang from '../views/tentang.vue'
+import AboutMe from '../views/aboutme.vue'
 
 const routes = [
   {
@@ -25,6 +26,11 @@ const routes = [
     path: '/tentang',
     name: 'Tentang',
     component: Tentang
+  },
+  {
+    path: '/aboutme',
+    name: 'AboutMe',
+    component: AboutMe
   },
   {
     path: '/detail/:id',
