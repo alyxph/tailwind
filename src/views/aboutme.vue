@@ -3,7 +3,7 @@
         <Navbar />
         <bout />
         <div class="h-full min-h-screen w-full bg-gray-800 pt-12 p-4">
-  <div class="grid gap-14 md:grid-cols-3 md:gap-5">
+  <div class="grid gap-14 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 md:gap-5">
     <div class="rounded-xl bg-white p-6 text-center shadow-xl">
       <div
         class="mx-auto flex h-16 w-16 -translate-y-12 transform items-center justify-center rounded-full bg-teal-400 shadow-lg shadow-teal-500/40">
